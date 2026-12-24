@@ -87,7 +87,7 @@ export default function RootLayout({
                 // 푸터에 실재하는 공식 채널만(site.links.smartstore + Footer BLOCKS 소셜/문의).
                 sameAs: [
                   site.links.smartstore,
-                  "https://www.instagram.com/design_studio_undesignated/",
+                  "https://www.instagram.com/studioudn/",
                   "https://www.threads.com/@design_studio_undesignated",
                   "https://talk.naver.com/WJJOCY8",
                 ],

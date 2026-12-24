@@ -81,7 +81,7 @@ const BLOCKS: { title: string; links: FooterLink[] }[] = [
       },
       {
         label: "Instagram",
-        href: "https://www.instagram.com/design_studio_undesignated/",
+        href: "https://www.instagram.com/studioudn/",
         external: true,
         icon: "instagram",
       },

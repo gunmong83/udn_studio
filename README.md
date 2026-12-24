@@ -12,7 +12,7 @@ Studio Undesignated(스튜디오 UDN)는 **정해지지 않은 가능성을 디�
 | 스튜디오 소개 | https://studioundesignated.com/about |
 | 작업 노트(저널) | https://studioundesignated.com/journal |
 | 스마트스토어 | https://smartstore.naver.com/studioudn |
-| Instagram | https://www.instagram.com/design_studio_undesignated/ |
+| Instagram | https://www.instagram.com/studioudn/ |
 | Threads | https://www.threads.com/@design_studio_undesignated |
 | 문의 | studioudn@naver.com · 카카오톡 채널 https://talk.naver.com/WJJOCY8 |
 
