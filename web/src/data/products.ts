@@ -243,13 +243,13 @@ export const products: Product[] = [
   },
   {
     slug: "che-postcard-2026",
-    title: "UDN PostCard 2026 Edible flowers in Season [彩 Che]",
+    title: "UDN PostCard 2026 Edible flowers in Season [彩 Ryung]",
     category: "Goods",
     kind: "product",
     image: "/assets/products/che-postcard-2026/main.jpg",
     aspect: "3959/2922",
     description: `the Vessel series 02
-[彩]Che, the color of mind
+[彩]Ryung, the color of mind
 Edible flowers in season Post Card
 100x148mm`,
     price: 2000,
@@ -260,19 +260,19 @@ Edible flowers in season Post Card
   },
   {
     slug: "che-postcard-2026-fruits",
-    title: "UDN PostCard 2026 Fruits in Season [彩 Che]",
+    title: "UDN PostCard 2026 Fruits in Season [彩 Ryung]",
     category: "Goods",
     kind: "product",
     image: "/assets/products/che-postcard-2026-fruits/main.jpg",
     aspect: "3959/2922",
     description: `the Vessel series 02
-[彩]CHE, the color of mind
+[彩]RYUNG, the color of mind
 Fruits in season Post Card
 100x148mm
 
-마음을 담는 그릇의 채색 시리즈 [彩]Che의 과실수 버젼입니다. 열매들은 마치 마음을 모으고 모아 결과로서 세상에 남기는 것 같습니다. 갖가지 색으로 맺는 결실들을 바라보며 우리도 어떠한 결실을 맺기 위해 우리의 마음의 색들을 모으고 있지 않을까 생각합니다. 제 자신의 계절의 색과 마음을 떠올려봅니다.
+마음을 담는 그릇의 채색 시리즈 [彩]Ryung의 과실수 버젼입니다. 열매들은 마치 마음을 모으고 모아 결과로서 세상에 남기는 것 같습니다. 갖가지 색으로 맺는 결실들을 바라보며 우리도 어떠한 결실을 맺기 위해 우리의 마음의 색들을 모으고 있지 않을까 생각합니다. 제 자신의 계절의 색과 마음을 떠올려봅니다.
 
-This is the fruit-bearing tree edition of Che [彩], the Colors of the Heart series from A Vessel for the Heart. Fruit seems to gather the heart, little by little, until it ripens into something tangible and leaves its presence in the world. As I look upon these fruits, each coming to fruition in its own hue, I wonder whether we, too, are gathering the many colors of our hearts toward something we hope one day to bring to fruition. I find myself contemplating the colors and feelings of the season that is uniquely my own.`,
+This is the fruit-bearing tree edition of Ryung [彩], the Colors of the Heart series from A Vessel for the Heart. Fruit seems to gather the heart, little by little, until it ripens into something tangible and leaves its presence in the world. As I look upon these fruits, each coming to fruition in its own hue, I wonder whether we, too, are gathering the many colors of our hearts toward something we hope one day to bring to fruition. I find myself contemplating the colors and feelings of the season that is uniquely my own.`,
     price: 2000,
     priceLabel: "2,000 KRW",
     soldOut: true,
@@ -281,7 +281,7 @@ This is the fruit-bearing tree edition of Che [彩], the Colors of the Heart ser
   },
   {
     slug: "che-postcard-2026-fruits-spring-strawberry",
-    title: "UDN PostCard 2026 Fruits in Season [彩 Che]",
+    title: "UDN PostCard 2026 Fruits in Season [彩 Ryung]",
     category: "Goods",
     kind: "product",
     image: "/assets/products/che-postcard-2026-fruits/spring-strawberry.jpg",
@@ -295,7 +295,7 @@ This is the fruit-bearing tree edition of Che [彩], the Colors of the Heart ser
   },
   {
     slug: "che-postcard-2026-fruits-spring-cheonhyehyang",
-    title: "UDN PostCard 2026 Fruits in Season [彩 Che]",
+    title: "UDN PostCard 2026 Fruits in Season [彩 Ryung]",
     category: "Goods",
     kind: "product",
     image: "/assets/products/che-postcard-2026-fruits/spring-cheonhyehyang.jpg",
@@ -309,7 +309,7 @@ This is the fruit-bearing tree edition of Che [彩], the Colors of the Heart ser
   },
   {
     slug: "che-postcard-2026-fruits-summer-maesil",
-    title: "UDN PostCard 2026 Fruits in Season [彩 Che]",
+    title: "UDN PostCard 2026 Fruits in Season [彩 Ryung]",
     category: "Goods",
     kind: "product",
     image: "/assets/products/che-postcard-2026-fruits/summer-maesil.jpg",
@@ -323,7 +323,7 @@ This is the fruit-bearing tree edition of Che [彩], the Colors of the Heart ser
   },
   {
     slug: "che-postcard-2026-fruits-summer-peach",
-    title: "UDN PostCard 2026 Fruits in Season [彩 Che]",
+    title: "UDN PostCard 2026 Fruits in Season [彩 Ryung]",
     category: "Goods",
     kind: "product",
     image: "/assets/products/che-postcard-2026-fruits/summer-peach.jpg",
@@ -337,7 +337,7 @@ This is the fruit-bearing tree edition of Che [彩], the Colors of the Heart ser
   },
   {
     slug: "che-postcard-2026-fruits-autumn-grape",
-    title: "UDN PostCard 2026 Fruits in Season [彩 Che]",
+    title: "UDN PostCard 2026 Fruits in Season [彩 Ryung]",
     category: "Goods",
     kind: "product",
     image: "/assets/products/che-postcard-2026-fruits/autumn-grape.jpg",
@@ -351,7 +351,7 @@ This is the fruit-bearing tree edition of Che [彩], the Colors of the Heart ser
   },
   {
     slug: "che-postcard-2026-fruits-autumn-persimmon",
-    title: "UDN PostCard 2026 Fruits in Season [彩 Che]",
+    title: "UDN PostCard 2026 Fruits in Season [彩 Ryung]",
     category: "Goods",
     kind: "product",
     image: "/assets/products/che-postcard-2026-fruits/autumn-persimmon.jpg",
@@ -365,7 +365,7 @@ This is the fruit-bearing tree edition of Che [彩], the Colors of the Heart ser
   },
   {
     slug: "che-postcard-2026-fruits-winter-sansuyu",
-    title: "UDN PostCard 2026 Fruits in Season [彩 Che]",
+    title: "UDN PostCard 2026 Fruits in Season [彩 Ryung]",
     category: "Goods",
     kind: "product",
     image: "/assets/products/che-postcard-2026-fruits/winter-sansuyu.jpg",
@@ -379,7 +379,7 @@ This is the fruit-bearing tree edition of Che [彩], the Colors of the Heart ser
   },
   {
     slug: "che-postcard-2026-fruits-winter-yuja",
-    title: "UDN PostCard 2026 Fruits in Season [彩 Che]",
+    title: "UDN PostCard 2026 Fruits in Season [彩 Ryung]",
     category: "Goods",
     kind: "product",
     image: "/assets/products/che-postcard-2026-fruits/winter-yuja.jpg",
@@ -412,19 +412,19 @@ The first work in Buhm[範], a series of vessels that hold The Law of Structure,
   },
   {
     slug: "che-sticker-2026-fruits",
-    title: "UDN STICKER 2026 Fruits in season [彩 Che]",
+    title: "UDN STICKER 2026 Fruits in season [彩 Ryung]",
     category: "Goods",
     kind: "product",
     image: "/assets/products/che-sticker-2026-fruits/main.jpg",
     aspect: "3959/2922",
     description: `the Vessel series 02
-[彩]Che, the color of mind
+[彩]Ryung, the color of mind
 Fruits Character Sticker
 200x140mm
 
-마음을 담는 그릇의 색채 시리즈 채[彩]Che의 과실들 캐릭터 버젼입니다. 다양한 모양 속에 갖가지 감정과 표정이 드러납니다. 이토록 다채로움을 담은 색채 그릇, 채가 이번에는 좀 더 가볍고 다가가기 쉬운 형태로 단순화 되었습니다. 다이어리를 꾸미거나 동봉하는 편지지에 붙여도 좋겠습니다. 투명한 PET재질로 되어있어 일반 스티커보다는 단단하고, 색상은 조금 더 화사합니다.
+마음을 담는 그릇의 색채 시리즈 채[彩]Ryung의 과실들 캐릭터 버젼입니다. 다양한 모양 속에 갖가지 감정과 표정이 드러납니다. 이토록 다채로움을 담은 색채 그릇, 채가 이번에는 좀 더 가볍고 다가가기 쉬운 형태로 단순화 되었습니다. 다이어리를 꾸미거나 동봉하는 편지지에 붙여도 좋겠습니다. 투명한 PET재질로 되어있어 일반 스티커보다는 단단하고, 색상은 조금 더 화사합니다.
 
-The fruits of Che [彩], the colour series of A Vessel for the Heart, take on a playful life as characters. Within their many shapes, a whole spectrum of feelings finds a face. Che, a vessel holding these many shades of the heart, now takes a simpler, lighter form—one that feels a little easier to welcome into everyday life. Let them brighten the pages of your journal, or carry a little feeling on the stationery tucked into a letter. Made from clear PET, they are firmer than ordinary stickers, with colours that bloom a little brighter.`,
+The fruits of Ryung [彩], the colour series of A Vessel for the Heart, take on a playful life as characters. Within their many shapes, a whole spectrum of feelings finds a face. Ryung, a vessel holding these many shades of the heart, now takes a simpler, lighter form—one that feels a little easier to welcome into everyday life. Let them brighten the pages of your journal, or carry a little feeling on the stationery tucked into a letter. Made from clear PET, they are firmer than ordinary stickers, with colours that bloom a little brighter.`,
     price: 3000,
     priceLabel: "3,000 KRW",
     soldOut: true,
@@ -478,7 +478,7 @@ May UDN’s vessels find their way safely to you.`,
   },
   {
     slug: "udn-sticky-notes-2026-fruits",
-    title: "UDN Sticky Notes 2026 Seasonal Fruits [標 Pyo]",
+    title: "UDN Sticky Notes 2026 Seasonal Fruits [標 Ryung]",
     category: "Goods",
     kind: "product",
     image: "/assets/products/udn-sticky-notes-2026-fruits/main.jpg",
@@ -488,78 +488,78 @@ May UDN’s vessels find their way safely to you.`,
     ],
     optionGallery: false,
     description: `the Vessel series 04.
-[標]Pyo, the pattern of imprint
+[標]Ryung, the pattern of imprint
 Fruits in season Sticky Note.
 70x70mm
 
-흔적의 패턴을 담는 네번째 그릇 시리즈의 표[標]Pyo는 인장이나 마크를 의미합니다. 중요한 정보들을 표시할 수 있고, 기존의 무언가에 나의 흔적을 남길 수 있습니다. 이 포스트잇은 글씨를 쓰기 어려운 구조로 되어있으며, 당신의 메세지를 찾아내는 데 많은 공을 들이게 할 것입니다. 내부에는 해당 과일의 조생종과 만생종, 그리고 품종이 적혀 있습니다.
+흔적의 패턴을 담는 네번째 그릇 시리즈의 표[標]Ryung는 인장이나 마크를 의미합니다. 중요한 정보들을 표시할 수 있고, 기존의 무언가에 나의 흔적을 남길 수 있습니다. 이 포스트잇은 글씨를 쓰기 어려운 구조로 되어있으며, 당신의 메세지를 찾아내는 데 많은 공을 들이게 할 것입니다. 내부에는 해당 과일의 조생종과 만생종, 그리고 품종이 적혀 있습니다.
 
-Pyo[標], meaning a seal or mark, is the fourth series in A Vessel—a vessel holding the patterns of the traces we leave. It marks what matters and lets you leave something of yourself upon what is already there. These sticky notes offer little room for writing, inviting you to take time and care in finding a place for your message. Within each fruit are the names of its varieties, including those that ripen early and those that ripen late.`,
-    price: 5000,
-    priceLabel: "5,000 KRW",
+Ryung[標], meaning a seal or mark, is the fourth series in A Vessel—a vessel holding the patterns of the traces we leave. It marks what matters and lets you leave something of yourself upon what is already there. These sticky notes offer little room for writing, inviting you to take time and care in finding a place for your message. Within each fruit are the names of its varieties, including those that ripen early and those that ripen late.`,
+    price: 4000,
+    priceLabel: "4,000 KRW",
     soldOut: false,
     optionGroup: "udn-sticky-notes-2026-fruits",
     shippingGroup: "udn-sticky-notes-2026-fruits",
   },
   {
     slug: "udn-sticky-notes-2026-peach",
-    title: "UDN Sticky Notes 2026 Seasonal Fruits [標 Pyo]",
+    title: "UDN Sticky Notes 2026 Seasonal Fruits [標 Ryung]",
     category: "Goods",
     kind: "product",
     image: "/assets/products/udn-sticky-notes-2026-fruits/main.jpg",
     aspect: "3959/2922",
-    price: 5000,
-    priceLabel: "5,000 KRW",
+    price: 4000,
+    priceLabel: "4,000 KRW",
     soldOut: false,
     optionGroup: "udn-sticky-notes-2026-fruits",
-    optionLabel: "복숭아 · 5,000원",
+    optionLabel: "복숭아 · 4,000원",
     shippingGroup: "udn-sticky-notes-2026-fruits",
   },
   {
     slug: "udn-sticky-notes-2026-grape",
-    title: "UDN Sticky Notes 2026 Seasonal Fruits [標 Pyo]",
+    title: "UDN Sticky Notes 2026 Seasonal Fruits [標 Ryung]",
     category: "Goods",
     kind: "product",
     image: "/assets/products/udn-sticky-notes-2026-fruits/main.jpg",
     aspect: "3959/2922",
-    price: 5000,
-    priceLabel: "5,000 KRW",
+    price: 4000,
+    priceLabel: "4,000 KRW",
     soldOut: false,
     optionGroup: "udn-sticky-notes-2026-fruits",
-    optionLabel: "포도 · 5,000원",
+    optionLabel: "포도 · 4,000원",
     shippingGroup: "udn-sticky-notes-2026-fruits",
   },
   {
     slug: "udn-sticky-notes-2026-strawberry",
-    title: "UDN Sticky Notes 2026 Seasonal Fruits [標 Pyo]",
+    title: "UDN Sticky Notes 2026 Seasonal Fruits [標 Ryung]",
     category: "Goods",
     kind: "product",
     image: "/assets/products/udn-sticky-notes-2026-fruits/main.jpg",
     aspect: "3959/2922",
-    price: 5000,
-    priceLabel: "5,000 KRW",
+    price: 4000,
+    priceLabel: "4,000 KRW",
     soldOut: false,
     optionGroup: "udn-sticky-notes-2026-fruits",
-    optionLabel: "딸기 · 5,000원",
+    optionLabel: "딸기 · 4,000원",
     shippingGroup: "udn-sticky-notes-2026-fruits",
   },
   {
     slug: "udn-sticky-notes-2026-yuju",
-    title: "UDN Sticky Notes 2026 Seasonal Fruits [標 Pyo]",
+    title: "UDN Sticky Notes 2026 Seasonal Fruits [標 Ryung]",
     category: "Goods",
     kind: "product",
     image: "/assets/products/udn-sticky-notes-2026-fruits/main.jpg",
     aspect: "3959/2922",
-    price: 5000,
-    priceLabel: "5,000 KRW",
+    price: 4000,
+    priceLabel: "4,000 KRW",
     soldOut: false,
     optionGroup: "udn-sticky-notes-2026-fruits",
-    optionLabel: "유자 · 5,000원",
+    optionLabel: "유자 · 4,000원",
     shippingGroup: "udn-sticky-notes-2026-fruits",
   },
   {
     slug: "che-postcard-2026-spring",
-    title: "UDN PostCard 2026 Edible flowers in Season [彩 Che]",
+    title: "UDN PostCard 2026 Edible flowers in Season [彩 Ryung]",
     category: "Goods",
     kind: "product",
     image: "/assets/products/che-postcard-2026/spring.jpg",
@@ -573,7 +573,7 @@ Pyo[標], meaning a seal or mark, is the fourth series in A Vessel—a vessel ho
   },
   {
     slug: "che-postcard-2026-summer",
-    title: "UDN PostCard 2026 Edible flowers in Season [彩 Che]",
+    title: "UDN PostCard 2026 Edible flowers in Season [彩 Ryung]",
     category: "Goods",
     kind: "product",
     image: "/assets/products/che-postcard-2026/summer.jpg",
@@ -587,7 +587,7 @@ Pyo[標], meaning a seal or mark, is the fourth series in A Vessel—a vessel ho
   },
   {
     slug: "che-postcard-2026-autumn",
-    title: "UDN PostCard 2026 Edible flowers in Season [彩 Che]",
+    title: "UDN PostCard 2026 Edible flowers in Season [彩 Ryung]",
     category: "Goods",
     kind: "product",
     image: "/assets/products/che-postcard-2026/autumn.jpg",
@@ -601,7 +601,7 @@ Pyo[標], meaning a seal or mark, is the fourth series in A Vessel—a vessel ho
   },
   {
     slug: "che-postcard-2026-winter",
-    title: "UDN PostCard 2026 Edible flowers in Season [彩 Che]",
+    title: "UDN PostCard 2026 Edible flowers in Season [彩 Ryung]",
     category: "Goods",
     kind: "product",
     image: "/assets/products/che-postcard-2026/winter.jpg",
@@ -615,20 +615,20 @@ Pyo[標], meaning a seal or mark, is the fourth series in A Vessel—a vessel ho
   },
   {
     slug: "che-card-2026",
-    title: "UDN CARD 2026 Edible Flowers [彩 Che]",
+    title: "UDN CARD 2026 Edible Flowers [彩 Ryung]",
     category: "Goods",
     kind: "product",
     image: "/assets/products/che-card-2026/main.jpg",
     aspect: "3959/2922",
     description: `the Vessel series 02.
-[彩]Che, the color of mind
+[彩]Ryung, the color of mind
 Edible flowers in season greeeting card.
 110x220mm
 
-마음을 담는 그릇의 색채 시리즈 채[彩]Che의 프리미엄 카드입니다. 이 카드들은 4개의 다양한 계절과 감정을 담고 있습니다. 해당 계절에만 볼 수 있고, 음식으로 사용되어질 수 있는 꽃들을 선보입니다. 이들 모두가 먹을 수 있다는 것은 첫번째 그릇 시리즈 령令과도 자연스럽게 이어집니다.  안부를 묻고 상대를 생각하는 마음을 담은 채彩 식용화 카드로 말만으로는 설명하기 어려운 당신의 감정을 더욱 선명하게 전달하길 기대합니다.
+마음을 담는 그릇의 색채 시리즈 채[彩]Ryung의 프리미엄 카드입니다. 이 카드들은 4개의 다양한 계절과 감정을 담고 있습니다. 해당 계절에만 볼 수 있고, 음식으로 사용되어질 수 있는 꽃들을 선보입니다. 이들 모두가 먹을 수 있다는 것은 첫번째 그릇 시리즈 령令과도 자연스럽게 이어집니다.  안부를 묻고 상대를 생각하는 마음을 담은 채彩 식용화 카드로 말만으로는 설명하기 어려운 당신의 감정을 더욱 선명하게 전달하길 기대합니다.
 
-These premium cards belong to Che[彩], the colour series of vessels that hold the heart. Each carries a season and the feelings that unfold within it, through edible flowers that bloom in their own time. Flowers that may nourish us as well as move us—a quiet thread connecting these cards to Ryung [令], the first vessel series.
-With a thought of someone dear, Che[彩] the edible flower cards hold what you wish to share. May they lend colour and clarity to the feelings that words alone cannot quite express.`,
+These premium cards belong to Ryung[彩], the colour series of vessels that hold the heart. Each carries a season and the feelings that unfold within it, through edible flowers that bloom in their own time. Flowers that may nourish us as well as move us—a quiet thread connecting these cards to Ryung [令], the first vessel series.
+With a thought of someone dear, Ryung[彩] the edible flower cards hold what you wish to share. May they lend colour and clarity to the feelings that words alone cannot quite express.`,
     price: 7000,
     priceLabel: "7,000 KRW",
     soldOut: true,
@@ -637,7 +637,7 @@ With a thought of someone dear, Che[彩] the edible flower cards hold what you w
   },
   {
     slug: "che-card-2026-spring",
-    title: "UDN CARD 2026 Edible Flowers [彩 Che]",
+    title: "UDN CARD 2026 Edible Flowers [彩 Ryung]",
     category: "Goods",
     kind: "product",
     image: "/assets/products/che-card-2026/spring.jpg",
@@ -651,7 +651,7 @@ With a thought of someone dear, Che[彩] the edible flower cards hold what you w
   },
   {
     slug: "che-card-2026-summer",
-    title: "UDN CARD 2026 Edible Flowers [彩 Che]",
+    title: "UDN CARD 2026 Edible Flowers [彩 Ryung]",
     category: "Goods",
     kind: "product",
     image: "/assets/products/che-card-2026/summer.jpg",
@@ -665,7 +665,7 @@ With a thought of someone dear, Che[彩] the edible flower cards hold what you w
   },
   {
     slug: "che-card-2026-autumn",
-    title: "UDN CARD 2026 Edible Flowers [彩 Che]",
+    title: "UDN CARD 2026 Edible Flowers [彩 Ryung]",
     category: "Goods",
     kind: "product",
     image: "/assets/products/che-card-2026/autumn.jpg",
@@ -679,7 +679,7 @@ With a thought of someone dear, Che[彩] the edible flower cards hold what you w
   },
   {
     slug: "che-card-2026-winter",
-    title: "UDN CARD 2026 Edible Flowers [彩 Che]",
+    title: "UDN CARD 2026 Edible Flowers [彩 Ryung]",
     category: "Goods",
     kind: "product",
     image: "/assets/products/che-card-2026/winter.jpg",
